@@ -1,6 +1,19 @@
 #include<iostream>
 using namespace std;
 
+//Pass by function reference variable
+// Local Variable Reference Variable
+
+// Same thing applied for pointers also, if we return a pointer to a local variable, it will be destroyed after the function ends and we will have a dangling pointer.
+
+int& func(int a){
+  int num = a;
+  int& ans = num;
+  return ans;
+}
+
+//pass by Reference
+
 void update2(int& n){
   n++;
 }
@@ -28,6 +41,8 @@ int main(){
       cout << "Before " << n << endl;
       update2(n);
       cout << "After " << n << endl;
+
+      func(n);
 
       return 0;
       
