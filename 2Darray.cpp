@@ -32,6 +32,15 @@ int main(){
         cout << endl;
     }
 
+    // releasing memory
+    for (int i = 0; i < n; i++){
+        delete[] arr[i];
+    }
+
+    delete[] arr;
+
+    // how to delete a 2D array in C++?
+
     return 0;
 
 }
